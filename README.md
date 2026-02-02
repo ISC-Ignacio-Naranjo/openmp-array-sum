@@ -93,13 +93,6 @@ for (int i = 0; i < N; i++) {
 - OpenMP divide las iteraciones del ciclo entre varios hilos.
 - Como cada iteración es independiente, este es un caso ideal para paralelización.
 
----
-
-## Evidencia sugerida para la entrega
-- **Captura 1:** `make run-demo` (muestra `tid` e índices calculados).
-- **Captura 2:** `OMP_NUM_THREADS=4 make run-lab` (muestra valores y `Result: OK`).
-
----
 
 ## Autor
 José Ignacio Naranjo Guerra
